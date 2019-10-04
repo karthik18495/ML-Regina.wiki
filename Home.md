@@ -16,5 +16,8 @@ Welcome to the ML-Regina wiki!
 
 
 # Possible time and workspace for meetings
-* To be discussed
+* Thursdays 1:00 PM to 2:30 PM 
+
+# Links to session summaries
+* [October 2 2019](/)
 
