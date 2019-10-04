@@ -19,5 +19,6 @@ Welcome to the ML-Regina wiki!
 * Thursdays 1:00 PM to 2:30 PM 
 
 # Links to session summaries
-* [October 2 2019](/)
+* [October 2 2019](https://github.com/karthik18495/ML-Regina/wiki/Oct_2_2019)
+* [October 10 2019](https://github.com/karthik18495/ML-Regina/wiki/Oct_10_2019)
 
